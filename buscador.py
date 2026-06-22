@@ -17,7 +17,7 @@ def cargar_configuracion(nombre_archivo):
             return datos['extraer']
     except FileNotFoundError:
         print(f"Archivo de configuración no encontrado: {ruta_completa}")
-        return [[".mil.uy", "ejercito"], [".edu.uy", "educa"], [".gub.uy", "gobierno"], [".org.uy", "uruguay"], [".com.uy", "uruguay"], [".net.uy", "uruguay"], ["montevideo.com.uy", "montevideo"]]
+        return [["@ejemplo.com", "ejemplo"], ["@correo.com", "correo"], ["@dominio.com", "dominio"], ["@empresa.com", "empresa"], ["@servicio.com", "servicio"]]
 
 # Intenta cargar la configuración desde el archivo 'config.json'
 extraer = cargar_configuracion('config.json')
